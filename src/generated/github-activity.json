@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:13:16.661Z",
+  "generatedAt": "2026-11-29T14:15:29.912Z",
   "username": "sureshHARDIYA",
   "profile": {
     "name": "Suresh KUMAR Mukhiya",
@@ -11,72 +11,72 @@
   "publicOnly": false,
   "windowDays": 90,
   "repositoriesAnalyzed": 39,
-  "recentCommits": 517,
+  "recentCommits": 524,
   "activityWeeks": [
     {
-      "start": "2026-09-05",
-      "label": "5 Sept",
+      "start": "2026-09-06",
+      "label": "6 Sept",
       "commits": 0
     },
     {
-      "start": "2026-09-12",
-      "label": "12 Sept",
+      "start": "2026-09-13",
+      "label": "13 Sept",
       "commits": 0
     },
     {
-      "start": "2026-09-19",
-      "label": "19 Sept",
+      "start": "2026-09-20",
+      "label": "20 Sept",
       "commits": 12
     },
     {
-      "start": "2026-09-26",
-      "label": "26 Sept",
+      "start": "2026-09-27",
+      "label": "27 Sept",
       "commits": 0
     },
     {
-      "start": "2026-10-03",
-      "label": "3 Oct",
+      "start": "2026-10-04",
+      "label": "4 Oct",
       "commits": 0
     },
     {
-      "start": "2026-10-10",
-      "label": "10 Oct",
+      "start": "2026-10-11",
+      "label": "11 Oct",
       "commits": 2
     },
     {
-      "start": "2026-10-17",
-      "label": "17 Oct",
+      "start": "2026-10-18",
+      "label": "18 Oct",
       "commits": 0
     },
     {
-      "start": "2026-10-24",
-      "label": "24 Oct",
-      "commits": 117
+      "start": "2026-10-25",
+      "label": "25 Oct",
+      "commits": 131
     },
     {
-      "start": "2026-10-31",
-      "label": "31 Oct",
-      "commits": 14
+      "start": "2026-11-01",
+      "label": "1 Nov",
+      "commits": 2
     },
     {
-      "start": "2026-11-07",
-      "label": "7 Nov",
-      "commits": 35
+      "start": "2026-11-08",
+      "label": "8 Nov",
+      "commits": 33
     },
     {
-      "start": "2026-11-14",
-      "label": "14 Nov",
-      "commits": 23
+      "start": "2026-11-15",
+      "label": "15 Nov",
+      "commits": 56
     },
     {
-      "start": "2026-11-21",
-      "label": "21 Nov",
-      "commits": 210
+      "start": "2026-11-22",
+      "label": "22 Nov",
+      "commits": 177
     },
     {
-      "start": "2026-11-28",
-      "label": "28 Nov",
-      "commits": 104
+      "start": "2026-11-29",
+      "label": "29 Nov",
+      "commits": 111
     }
   ],
   "technologies": [
@@ -120,13 +120,13 @@
       "name": "Python",
       "category": "Backend",
       "repositories": 12,
-      "recentCommits": 454
+      "recentCommits": 461
     },
     {
       "name": "Shell",
       "category": "Platform",
       "repositories": 12,
-      "recentCommits": 239
+      "recentCommits": 246
     },
     {
       "name": "Tailwind CSS",
@@ -174,15 +174,15 @@
   "languages": [
     {
       "name": "JavaScript",
-      "percentage": 40.4
+      "percentage": 40
     },
     {
       "name": "TypeScript",
-      "percentage": 39.6
+      "percentage": 39.2
     },
     {
       "name": "Python",
-      "percentage": 10.1
+      "percentage": 10.9
     },
     {
       "name": "TeX",
@@ -201,12 +201,12 @@
       "percentage": 0.6
     },
     {
-      "name": "Rust",
+      "name": "C#",
       "percentage": 0.6
     },
     {
-      "name": "C#",
-      "percentage": 0.6
+      "name": "Rust",
+      "percentage": 0.5
     },
     {
       "name": "SCSS",
@@ -215,6 +215,10 @@
     {
       "name": "HTML",
       "percentage": 0.3
+    },
+    {
+      "name": "CodeQL",
+      "percentage": 0
     },
     {
       "name": "Dockerfile",
@@ -238,21 +242,21 @@
       "name": "Private personal work",
       "url": "https://github.com/sureshHARDIYA",
       "description": null,
-      "pushedAt": "2026-11-28T14:13:16.661Z",
-      "recentCommits": 238,
+      "pushedAt": "2026-11-29T14:15:29.912Z",
+      "recentCommits": 245,
       "repositoryCount": 24,
       "languages": [
         "Python",
-        "Shell",
         "TeX",
-        "TypeScript"
+        "Shell",
+        "CodeQL"
       ]
     },
     {
       "name": "Public personal work",
       "url": "https://github.com/sureshHARDIYA",
       "description": null,
-      "pushedAt": "2026-11-28T14:13:16.661Z",
+      "pushedAt": "2026-11-29T14:15:29.912Z",
       "recentCommits": 279,
       "repositoryCount": 15,
       "languages": [
