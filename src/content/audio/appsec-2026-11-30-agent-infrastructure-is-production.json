@@ -1,0 +1,99 @@
+{
+  "version": 3,
+  "contentHash": "ba76ca9fcc90395567af1b84dccfa0dc26e08f41f7d6df514c2130f743f62f59",
+  "voice": "en-US-Chirp3-HD-Leda",
+  "language": "en",
+  "storage": "r2",
+  "publicBaseUrl": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev",
+  "segments": [
+    {
+      "id": "listen-section-0",
+      "part": 0,
+      "text": "Executive summary The most important decision this week is whether agent infrastructure receives the",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-11-30-agent-infrastructure-is-production/7b3f190aab1327bb7b12.mp3",
+      "duration": 48.576
+    },
+    {
+      "id": "listen-section-1",
+      "part": 0,
+      "text": "Risk at a glance - Act now if exposed \u2014 Ruflo MCP bridge RCE: ruflo before 3.16.3 can expose unauthe",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-11-30-agent-infrastructure-is-production/bc031c082569f0f89530.mp3",
+      "duration": 126.456
+    },
+    {
+      "id": "listen-section-2",
+      "part": 0,
+      "text": "Ruflo: an MCP endpoint became an unauthenticated shell What changed. GitHub reviewed CVE-2026-59726 ",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-11-30-agent-infrastructure-is-production/83e55f7ae3d7a378bdb9.mp3",
+      "duration": 160.536
+    },
+    {
+      "id": "listen-section-3",
+      "part": 0,
+      "text": "MCP-themed PyPI packages targeted agent environments What changed. GitHub and OpenSSF published malw",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-11-30-agent-infrastructure-is-production/53ac75d8e7091a00eb00.mp3",
+      "duration": 155.328
+    },
+    {
+      "id": "listen-section-4",
+      "part": 0,
+      "text": "kube-client: a configured cluster CA was not exclusive What changed. RustSec issued RUSTSEC-2026-060",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-11-30-agent-infrastructure-is-production/cc72a9d9aa03b9acc1ab.mp3",
+      "duration": 153.576
+    },
+    {
+      "id": "listen-section-5",
+      "part": 0,
+      "text": "xmloxide: a small DTD can terminate a Rust service What changed. RustSec issued RUSTSEC-2026-0599 on",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-11-30-agent-infrastructure-is-production/1970f984aef8843d3a73.mp3",
+      "duration": 112.464
+    },
+    {
+      "id": "listen-section-6",
+      "part": 0,
+      "text": "Supply-chain watch The MCP-themed PyPI campaign is the consequential supply-chain event for this sta",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-11-30-agent-infrastructure-is-production/779cab55b876d5d634cc.mp3",
+      "duration": 62.784
+    },
+    {
+      "id": "listen-section-7",
+      "part": 0,
+      "text": "AI-assisted development watch The Ruflo issue connects three agent-specific failure modes: an unauth",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-11-30-agent-infrastructure-is-production/481a8cdb5f1f590297fa.mp3",
+      "duration": 54.696
+    },
+    {
+      "id": "listen-section-8",
+      "part": 0,
+      "text": "Developer checklist Today - [ ] Ruflo: resolve the deployed version and probe /mcp without credentia",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-11-30-agent-infrastructure-is-production/9ed72334e1a9e28047f4.mp3",
+      "duration": 137.496
+    },
+    {
+      "id": "listen-section-9",
+      "part": 0,
+      "text": "Copy this prompt This section contains a code example. Refer to the written article for the implemen",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-11-30-agent-infrastructure-is-production/b1696f943b98a66fb87b.mp3",
+      "duration": 8.064
+    },
+    {
+      "id": "listen-section-10",
+      "part": 0,
+      "text": "Monday action plan 1. AI/agent platform lead: patch and contain Ruflo; complete with version evidenc",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-11-30-agent-infrastructure-is-production/1b226574dc7015a49682.mp3",
+      "duration": 64.128
+    },
+    {
+      "id": "listen-section-11",
+      "part": 0,
+      "text": "References - GitHub Advisory Database \u2014 CVE-2026-59726 / GHSA-c4hm-4h84-2cf3, reviewed 24 November 2",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-11-30-agent-infrastructure-is-production/9d71bc33e1885881b827.mp3",
+      "duration": 85.176
+    }
+  ],
+  "episode": {
+    "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-11-30-agent-infrastructure-is-production/episode-f44f3d0937e69fdef24a.mp3",
+    "bytes": 4677120,
+    "duration": 1169.28
+  }
+}
