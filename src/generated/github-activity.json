@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:57:56.617Z",
+  "generatedAt": "2026-12-05T14:22:49.596Z",
   "username": "sureshHARDIYA",
   "profile": {
     "name": "Suresh KUMAR Mukhiya",
@@ -14,69 +14,69 @@
   "recentCommits": 542,
   "activityWeeks": [
     {
-      "start": "2026-09-11",
-      "label": "11 Sept",
+      "start": "2026-09-12",
+      "label": "12 Sept",
       "commits": 0
     },
     {
-      "start": "2026-09-18",
-      "label": "18 Sept",
+      "start": "2026-09-19",
+      "label": "19 Sept",
       "commits": 12
     },
     {
-      "start": "2026-09-25",
-      "label": "25 Sept",
+      "start": "2026-09-26",
+      "label": "26 Sept",
       "commits": 0
     },
     {
-      "start": "2026-10-02",
-      "label": "2 Oct",
+      "start": "2026-10-03",
+      "label": "3 Oct",
       "commits": 0
     },
     {
-      "start": "2026-10-09",
-      "label": "9 Oct",
+      "start": "2026-10-10",
+      "label": "10 Oct",
       "commits": 2
     },
     {
-      "start": "2026-10-16",
-      "label": "16 Oct",
+      "start": "2026-10-17",
+      "label": "17 Oct",
       "commits": 0
     },
     {
-      "start": "2026-10-23",
-      "label": "23 Oct",
-      "commits": 31
+      "start": "2026-10-24",
+      "label": "24 Oct",
+      "commits": 117
     },
     {
-      "start": "2026-10-30",
-      "label": "30 Oct",
-      "commits": 100
+      "start": "2026-10-31",
+      "label": "31 Oct",
+      "commits": 14
     },
     {
-      "start": "2026-11-06",
-      "label": "6 Nov",
-      "commits": 34
+      "start": "2026-11-07",
+      "label": "7 Nov",
+      "commits": 35
     },
     {
-      "start": "2026-11-13",
-      "label": "13 Nov",
-      "commits": 18
+      "start": "2026-11-14",
+      "label": "14 Nov",
+      "commits": 22
     },
     {
-      "start": "2026-11-20",
-      "label": "20 Nov",
-      "commits": 197
+      "start": "2026-11-21",
+      "label": "21 Nov",
+      "commits": 192
     },
     {
-      "start": "2026-11-27",
-      "label": "27 Nov",
-      "commits": 88
+      "start": "2026-11-28",
+      "label": "28 Nov",
+      "commits": 103
     },
     {
-      "start": "2026-12-04",
-      "label": "4 Dec",
-      "commits": 60
+      "start": "2026-12-05",
+      "label": "5 Dec",
+      "commits": 45
     }
   ],
   "technologies": [
@@ -173,16 +173,20 @@
   ],
   "languages": [
     {
-      "name": "JavaScript",
-      "percentage": 38.2
+      "name": "TypeScript",
+      "percentage": 37.2
     },
     {
-      "name": "TypeScript",
-      "percentage": 37.5
+      "name": "JavaScript",
+      "percentage": 33.4
     },
     {
       "name": "Python",
-      "percentage": 14.8
+      "percentage": 14.7
+    },
+    {
+      "name": "HTML",
+      "percentage": 5.6
     },
     {
       "name": "TeX",
@@ -207,10 +211,6 @@
     {
       "name": "Rust",
       "percentage": 0.5
-    },
-    {
-      "name": "HTML",
-      "percentage": 0.3
     },
     {
       "name": "SCSS",
@@ -239,30 +239,30 @@
   ],
   "repositories": [
     {
+      "name": "Private personal work",
+      "url": "https://github.com/sureshHARDIYA",
+      "description": null,
+      "pushedAt": "2026-12-05T14:22:49.596Z",
+      "recentCommits": 262,
+      "repositoryCount": 24,
+      "languages": [
+        "JavaScript",
+        "HTML",
+        "TypeScript",
+        "SCSS"
+      ]
+    },
+    {
       "name": "Public personal work",
       "url": "https://github.com/sureshHARDIYA",
       "description": null,
-      "pushedAt": "2026-12-04T05:57:56.617Z",
+      "pushedAt": "2026-12-05T14:22:49.596Z",
       "recentCommits": 280,
       "repositoryCount": 15,
       "languages": [
         "TypeScript",
         "CSS",
         "Python",
-        "JavaScript"
-      ]
-    },
-    {
-      "name": "Private personal work",
-      "url": "https://github.com/sureshHARDIYA",
-      "description": null,
-      "pushedAt": "2026-12-04T05:57:56.617Z",
-      "recentCommits": 262,
-      "repositoryCount": 24,
-      "languages": [
-        "TypeScript",
-        "SCSS",
-        "CSS",
         "JavaScript"
       ]
     }
