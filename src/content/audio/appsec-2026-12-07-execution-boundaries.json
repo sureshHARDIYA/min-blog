@@ -1,0 +1,92 @@
+{
+  "version": 3,
+  "contentHash": "385cfd30cb5e99173603a19b764786b48278d3fde16406c25f14d0eed0748107",
+  "voice": "en-US-Chirp3-HD-Leda",
+  "language": "en",
+  "storage": "r2",
+  "publicBaseUrl": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev",
+  "segments": [
+    {
+      "id": "listen-section-0",
+      "part": 0,
+      "text": "Executive summary The engineering decision this week is whether systems that execute untrusted input",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-07-execution-boundaries/e5d85f855c8157df7594.mp3",
+      "duration": 38.544
+    },
+    {
+      "id": "listen-section-1",
+      "part": 0,
+      "text": "Risk at a glance - Act now if compiling untrusted WebAssembly \u2014 Wasmtime memory and control-flow fau",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-07-execution-boundaries/a3035c8eea9097071e15.mp3",
+      "duration": 124.368
+    },
+    {
+      "id": "listen-section-2",
+      "part": 0,
+      "text": "Wasmtime: two compiler overflows cross the sandbox boundary What changed. RustSec issued RUSTSEC-202",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-07-execution-boundaries/68531a9d584b998fa39f.mp3",
+      "duration": 148.944
+    },
+    {
+      "id": "listen-section-3",
+      "part": 0,
+      "text": "cross-spawn: an argument became a Windows command What changed. GitHub reviewed CVE-2026-137199 / GH",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-07-execution-boundaries/181b868f387c8db6de81.mp3",
+      "duration": 168.096
+    },
+    {
+      "id": "listen-section-4",
+      "part": 0,
+      "text": "Jupyter MCP Server: Host: localhost was not proof of locality What changed. GitHub added CVE-2026-13",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-07-execution-boundaries/42288d87f3491cf5deb4.mp3",
+      "duration": 172.536
+    },
+    {
+      "id": "listen-section-5",
+      "part": 0,
+      "text": "Supply-chain watch The cross-spawn issue is the material supply-chain action for this stack: a trans",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-07-execution-boundaries/980e5b5b6adf57fa43a9.mp3",
+      "duration": 55.608
+    },
+    {
+      "id": "listen-section-6",
+      "part": 0,
+      "text": "AI-assisted development watch The Jupyter MCP bypass is a useful secure-review test for agent-genera",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-07-execution-boundaries/7b85959a21537a794536.mp3",
+      "duration": 47.496
+    },
+    {
+      "id": "listen-section-7",
+      "part": 0,
+      "text": "Developer checklist Today - [ ] Wasmtime: resolve every deployed runtime and block untrusted Wasm on",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-07-execution-boundaries/2d09b53c7f08120cd568.mp3",
+      "duration": 139.776
+    },
+    {
+      "id": "listen-section-8",
+      "part": 0,
+      "text": "Copy this prompt This section contains a code example. Refer to the written article for the implemen",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-07-execution-boundaries/b1696f943b98a66fb87b.mp3",
+      "duration": 7.056
+    },
+    {
+      "id": "listen-section-9",
+      "part": 0,
+      "text": "Monday action plan 1. Rust/runtime platform lead: patch every reachable Wasmtime line; complete with",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-07-execution-boundaries/f55633cd23c2e9e56624.mp3",
+      "duration": 62.856
+    },
+    {
+      "id": "listen-section-10",
+      "part": 0,
+      "text": "References - RustSec \u2014 RUSTSEC-2026-0634, issued 5 December 2026 - RustSec \u2014 RUSTSEC-2026-0637, issu",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-07-execution-boundaries/65950a62d8027d8c5811.mp3",
+      "duration": 30.048
+    }
+  ],
+  "episode": {
+    "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-07-execution-boundaries/episode-1db98504bbf280ce7c0c.mp3",
+    "bytes": 3981312,
+    "duration": 995.328
+  }
+}
