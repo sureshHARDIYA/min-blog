@@ -1,0 +1,99 @@
+{
+  "version": 3,
+  "contentHash": "f1726bb89934167be19ec4471b921f656387c6295322cc45491a8820153a5ddd",
+  "voice": "en-US-Chirp3-HD-Leda",
+  "language": "en",
+  "storage": "r2",
+  "publicBaseUrl": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev",
+  "segments": [
+    {
+      "id": "listen-section-0",
+      "part": 0,
+      "text": "Executive summary This week's priority is to patch components that process hostile input before norm",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-14-control-planes-and-parser-limits/786723f207dd86457991.mp3",
+      "duration": 47.496
+    },
+    {
+      "id": "listen-section-1",
+      "part": 0,
+      "text": "Risk at a glance - Act now \u2014 December SQL Server security release: Microsoft shipped security update",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-14-control-planes-and-parser-limits/f489b0b922547df59c61.mp3",
+      "duration": 135.264
+    },
+    {
+      "id": "listen-section-2",
+      "part": 0,
+      "text": "SQL Server: the December release is a database-platform event What changed. Microsoft released Decem",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-14-control-planes-and-parser-limits/847e97eb783f8f79e5af.mp3",
+      "duration": 170.376
+    },
+    {
+      "id": "listen-section-3",
+      "part": 0,
+      "text": "Mobile MCP: \u201clocalhost\u201d in a log was not a network boundary What changed. GitHub published CVE-2026-",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-14-control-planes-and-parser-limits/d6962b203f101cd1a51e.mp3",
+      "duration": 169.488
+    },
+    {
+      "id": "listen-section-4",
+      "part": 0,
+      "text": "aws-smithy-json: unknown fields can exhaust the Rust stack What changed. RustSec issued RUSTSEC-2026",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-14-control-planes-and-parser-limits/70ac599c7f0940600118.mp3",
+      "duration": 138.288
+    },
+    {
+      "id": "listen-section-5",
+      "part": 0,
+      "text": "node-tar: path validation covered the member but not its link target What changed. GitHub reviewed C",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-14-control-planes-and-parser-limits/866b21161756c6cbfb59.mp3",
+      "duration": 151.728
+    },
+    {
+      "id": "listen-section-6",
+      "part": 0,
+      "text": "Supply-chain watch node-tar illustrates why a clean dependency scan is not the same as an exposure d",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-14-control-planes-and-parser-limits/2eb5810d21129b810ebf.mp3",
+      "duration": 47.184
+    },
+    {
+      "id": "listen-section-7",
+      "part": 0,
+      "text": "AI-assisted development watch The Mobile MCP issue is a direct warning for agent tooling: a log line",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-14-control-planes-and-parser-limits/4a84c17c736f4ac0b748.mp3",
+      "duration": 57.504
+    },
+    {
+      "id": "listen-section-8",
+      "part": 0,
+      "text": "Developer checklist Today - [ ] SQL Server: inventory every instance's exact product version and ser",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-14-control-planes-and-parser-limits/0479e1c00bf39ff8b652.mp3",
+      "duration": 137.496
+    },
+    {
+      "id": "listen-section-9",
+      "part": 0,
+      "text": "Copy this prompt This section contains a code example. Refer to the written article for the implemen",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-14-control-planes-and-parser-limits/b1696f943b98a66fb87b.mp3",
+      "duration": 8.064
+    },
+    {
+      "id": "listen-section-10",
+      "part": 0,
+      "text": "Monday action plan 1. Database platform lead: map and patch all supported SQL Server instances; comp",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-14-control-planes-and-parser-limits/449ce633ea26ab473afb.mp3",
+      "duration": 58.848
+    },
+    {
+      "id": "listen-section-11",
+      "part": 0,
+      "text": "References - Microsoft Support \u2014 latest SQL Server updates and version history, updated 8 December 2",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-14-control-planes-and-parser-limits/b92a63af26cbf91b0933.mp3",
+      "duration": 71.256
+    }
+  ],
+  "episode": {
+    "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-14-control-planes-and-parser-limits/episode-9ffa90a664d6fe9af1a0.mp3",
+    "bytes": 4771968,
+    "duration": 1192.992
+  }
+}
