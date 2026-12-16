@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:12:36.436Z",
+  "generatedAt": "2026-12-16T15:58:53.973Z",
   "username": "sureshHARDIYA",
   "profile": {
     "name": "Suresh KUMAR Mukhiya",
@@ -26,22 +26,22 @@
     {
       "start": "2026-10-07",
       "label": "7 Oct",
-      "commits": 0
+      "commits": 2
     },
     {
       "start": "2026-10-14",
       "label": "14 Oct",
-      "commits": 2
+      "commits": 0
     },
     {
       "start": "2026-10-21",
       "label": "21 Oct",
-      "commits": 28
+      "commits": 31
     },
     {
       "start": "2026-10-28",
       "label": "28 Oct",
-      "commits": 103
+      "commits": 100
     },
     {
       "start": "2026-11-04",
@@ -61,12 +61,12 @@
     {
       "start": "2026-11-25",
       "label": "25 Nov",
-      "commits": 97
+      "commits": 106
     },
     {
       "start": "2026-12-02",
       "label": "2 Dec",
-      "commits": 69
+      "commits": 51
     },
     {
       "start": "2026-12-09",
@@ -76,7 +76,7 @@
     {
       "start": "2026-12-16",
       "label": "16 Dec",
-      "commits": 29
+      "commits": 38
     }
   ],
   "technologies": [
@@ -174,15 +174,15 @@
   "languages": [
     {
       "name": "TypeScript",
-      "percentage": 39.3
+      "percentage": 39.2
     },
     {
       "name": "JavaScript",
-      "percentage": 35.6
+      "percentage": 35.5
     },
     {
       "name": "Python",
-      "percentage": 9.3
+      "percentage": 9.5
     },
     {
       "name": "HTML",
@@ -190,7 +190,7 @@
     },
     {
       "name": "TeX",
-      "percentage": 5
+      "percentage": 4.9
     },
     {
       "name": "Shell",
@@ -235,24 +235,10 @@
   ],
   "repositories": [
     {
-      "name": "Public personal work",
-      "url": "https://github.com/sureshHARDIYA",
-      "description": null,
-      "pushedAt": "2026-12-16T01:12:36.436Z",
-      "recentCommits": 280,
-      "repositoryCount": 16,
-      "languages": [
-        "TypeScript",
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ]
-    },
-    {
       "name": "Private personal work",
       "url": "https://github.com/sureshHARDIYA",
       "description": null,
-      "pushedAt": "2026-12-16T01:12:36.436Z",
+      "pushedAt": "2026-12-16T15:58:53.973Z",
       "recentCommits": 208,
       "repositoryCount": 23,
       "languages": [
@@ -260,6 +246,20 @@
         "Shell",
         "TypeScript",
         "Rust"
+      ]
+    },
+    {
+      "name": "Public personal work",
+      "url": "https://github.com/sureshHARDIYA",
+      "description": null,
+      "pushedAt": "2026-12-16T15:58:53.973Z",
+      "recentCommits": 280,
+      "repositoryCount": 16,
+      "languages": [
+        "TypeScript",
+        "CSS",
+        "Python",
+        "JavaScript"
       ]
     }
   ],
