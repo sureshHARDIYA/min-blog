@@ -1,0 +1,92 @@
+{
+  "version": 3,
+  "contentHash": "c5301e027cd91fbd9d13e2cfbde5085da4fe10a7c149c455c2df11c6b69f4179",
+  "voice": "en-US-Chirp3-HD-Leda",
+  "language": "en",
+  "storage": "r2",
+  "publicBaseUrl": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev",
+  "segments": [
+    {
+      "id": "listen-section-0",
+      "part": 0,
+      "text": "Executive summary This week's engineering decision is straightforward: move supported Next.js 15 and",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-21-nextjs-reachability-and-build-trust/4e105d95e41e64d578d5.mp3",
+      "duration": 45.984
+    },
+    {
+      "id": "listen-section-1",
+      "part": 0,
+      "text": "Risk at a glance - Act now \u2014 Next.js 15/16 security release: versions through 15.5.29 and 16.5.1 are",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-21-nextjs-reachability-and-build-trust/2b68c4ab8ee2a046c3c0.mp3",
+      "duration": 131.616
+    },
+    {
+      "id": "listen-section-2",
+      "part": 0,
+      "text": "Next.js: one upgrade closes several different boundaries What changed. On 15 December, Vercel publis",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-21-nextjs-reachability-and-build-trust/2204a2f9bec63e8cb3a6.mp3",
+      "duration": 264.456
+    },
+    {
+      "id": "listen-section-3",
+      "part": 0,
+      "text": "Rust supply chain: three crates had a three-hour window What changed. RustSec issued RUSTSEC-2026-06",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-21-nextjs-reachability-and-build-trust/ce51fb6f139d61ffbe9f.mp3",
+      "duration": 138.696
+    },
+    {
+      "id": "listen-section-4",
+      "part": 0,
+      "text": "node-semver: package prevalence is not the exposure condition What changed. GitHub reviewed CVE-2026",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-21-nextjs-reachability-and-build-trust/a7d63a8c3941a7f0ca43.mp3",
+      "duration": 153.288
+    },
+    {
+      "id": "listen-section-5",
+      "part": 0,
+      "text": "Supply-chain watch Dependency-Track's main repository now states that v4 reached end of life in Dece",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-21-nextjs-reachability-and-build-trust/e4f5c9d420004033dc1c.mp3",
+      "duration": 65.688
+    },
+    {
+      "id": "listen-section-6",
+      "part": 0,
+      "text": "AI-assisted development watch The Next.js middleware advisory is a useful design warning for generat",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-21-nextjs-reachability-and-build-trust/6b8de4629a43f21a06f9.mp3",
+      "duration": 53.568
+    },
+    {
+      "id": "listen-section-7",
+      "part": 0,
+      "text": "Developer checklist Today - [ ] Next.js: resolve the deployed framework version for every applicatio",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-21-nextjs-reachability-and-build-trust/e6375e8e5dee60340512.mp3",
+      "duration": 145.968
+    },
+    {
+      "id": "listen-section-8",
+      "part": 0,
+      "text": "Copy this prompt This section contains a code example. Refer to the written article for the implemen",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-21-nextjs-reachability-and-build-trust/b1696f943b98a66fb87b.mp3",
+      "duration": 7.248
+    },
+    {
+      "id": "listen-section-9",
+      "part": 0,
+      "text": "Monday action plan 1. Web platform lead: upgrade supported Next.js 15/16 applications; complete with",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-21-nextjs-reachability-and-build-trust/a8ef68d6755565b09ac5.mp3",
+      "duration": 62.328
+    },
+    {
+      "id": "listen-section-10",
+      "part": 0,
+      "text": "References - Vercel maintainer advisories \u2014 Next.js security advisories, published 15 December 2026 ",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-21-nextjs-reachability-and-build-trust/0869eda91f6f696afdd1.mp3",
+      "duration": 149.928
+    }
+  ],
+  "episode": {
+    "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-21-nextjs-reachability-and-build-trust/episode-a6c7b212d00edc2897da.mp3",
+    "bytes": 4875072,
+    "duration": 1218.768
+  }
+}
