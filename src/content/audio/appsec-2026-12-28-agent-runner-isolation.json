@@ -1,0 +1,78 @@
+{
+  "version": 3,
+  "contentHash": "311cc66a72b13dd2e3c0a532f3782a1cdde3286ad735a82074c72be06621f50b",
+  "voice": "en-US-Chirp3-HD-Leda",
+  "language": "en",
+  "storage": "r2",
+  "publicBaseUrl": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev",
+  "segments": [
+    {
+      "id": "listen-section-0",
+      "part": 0,
+      "text": "Executive summary If an agent or plugin runner executes untrusted JavaScript, review what the worker",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-28-agent-runner-isolation/1a5bf9ae2de8c794a148.mp3",
+      "duration": 41.736
+    },
+    {
+      "id": "listen-section-1",
+      "part": 0,
+      "text": "Risk at a glance - Act now where untrusted scripts run \u2014 npm vm2 through 3.12.0: CVE-2026-93603 and ",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-28-agent-runner-isolation/a3594ce1c1d317f52c41.mp3",
+      "duration": 35.208
+    },
+    {
+      "id": "listen-section-2",
+      "part": 0,
+      "text": "vm2: review the host boundary, not just the version What changed. On 22 December, GitHub published a",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-28-agent-runner-isolation/8aab03130b6183b93811.mp3",
+      "duration": 152.448
+    },
+    {
+      "id": "listen-section-3",
+      "part": 0,
+      "text": "Supply-chain watch Keep a CycloneDX inventory for the actual worker image alongside the lockfile inv",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-28-agent-runner-isolation/09e0f6af5a86025daadb.mp3",
+      "duration": 26.688
+    },
+    {
+      "id": "listen-section-4",
+      "part": 0,
+      "text": "AI-assisted development watch Require agent-generated scripts to run in disposable, least-privilege ",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-28-agent-runner-isolation/90c02ed393a071116fa0.mp3",
+      "duration": 27.696
+    },
+    {
+      "id": "listen-section-5",
+      "part": 0,
+      "text": "Developer checklist Today - [ ] Resolve vm2 in lockfiles and worker images; record the exact version",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-28-agent-runner-isolation/c9be7af788561f343b97.mp3",
+      "duration": 58.824
+    },
+    {
+      "id": "listen-section-6",
+      "part": 0,
+      "text": "Copy this prompt This section contains a code example. Refer to the written article for the implemen",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-28-agent-runner-isolation/b1696f943b98a66fb87b.mp3",
+      "duration": 7.296
+    },
+    {
+      "id": "listen-section-7",
+      "part": 0,
+      "text": "Monday action plan 1. Runner owner: inventory execution workers; produce a version-and-reachability ",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-28-agent-runner-isolation/f535070223b64cd71a4a.mp3",
+      "duration": 28.344
+    },
+    {
+      "id": "listen-section-8",
+      "part": 0,
+      "text": "References - GitHub Advisory Database \u2014 CVE-2026-93603, published and reviewed 22 December 2026 - Gi",
+      "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-28-agent-runner-isolation/6024c19827140cc775bf.mp3",
+      "duration": 22.656
+    }
+  ],
+  "episode": {
+    "url": "https://pub-f80efacb39074f8597b4cc46baea34da.r2.dev/articles/appsec-2026-12-28-agent-runner-isolation/episode-b55336082be593901ab5.mp3",
+    "bytes": 1603584,
+    "duration": 400.896
+  }
+}
